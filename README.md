@@ -38,7 +38,14 @@ There are some optimizations that could be found with future avx512 revisions, b
 
 # 📈 Performance
 
-I am currently testing this, but versus the previous random number generator I was utilizing, this is roughly 6 times faster!
+<img width="589" height="353" alt="image" src="https://github.com/user-attachments/assets/6e582fa7-1682-4a59-9e5e-eb267624bcd1" />
+
+This testing was performed on a Xeon Phi 7250 Cpu with 1x process. results are made equal by making each of the other libraries compute
+8 new randomized values for each iteration that the prng512() generated 8. The speedup compared to these other libraries is below.
+
+<img width="589" height="353" alt="image" src="https://github.com/user-attachments/assets/35a3bf05-a107-4e55-9b4f-905a03ed5319" />
+
+
 
 # 📫 Contact
 
